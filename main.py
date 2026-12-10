@@ -6,7 +6,7 @@ Menulis satu baris ke /output/entry.txt.
 
 import os
 
-ENTRY = "Nak, pulang sebelum magrib ya, lauk di meja ibu hitung, ayamnya tinggal tiga potong buat berempat."
+ENTRY = "Nak, pulang sebelum magrib ya, lauk di meja ibu hitung, ayamnya tinggal dua potong buat berempat."
 
 OUTPUT_DIR = "/output"
 OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
